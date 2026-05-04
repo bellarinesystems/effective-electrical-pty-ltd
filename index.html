@@ -1,0 +1,497 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Effective Electrical | Ballarat Electrician & Off-Grid Solar Specialists</title>
+<meta name="description" content="Trusted Ballarat electrician for emergency call-outs, off-grid solar & generator installs. Honest advice, fast response, quality work. Call (03) 5339 8087.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Raleway:wght@600;700;800;900&family=Open+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<style>
+:root{
+  --yellow:#FFD60A;
+  --yellow-soft:#FFF4B8;
+  --yellow-tint:#FFFBEA;
+  --charcoal:#1C1C1E;
+  --charcoal-2:#2C2C2E;
+  --grey:#6B7280;
+  --light:#F5F5F7;
+  --white:#FFFFFF;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:'Open Sans',sans-serif;color:var(--charcoal);line-height:1.65;background:var(--white);overflow-x:hidden}
+h1,h2,h3,h4{font-family:'Raleway',sans-serif;font-weight:800;color:var(--charcoal);line-height:1.15}
+a{text-decoration:none;color:inherit}
+img{max-width:100%}
+.container{max-width:1200px;margin:0 auto;padding:0 24px}
+
+/* NAV */
+.navbar{position:sticky;top:0;background:var(--charcoal);z-index:1000;border-bottom:3px solid var(--yellow)}
+.nav-wrap{display:flex;justify-content:space-between;align-items:center;padding:18px 24px;max-width:1280px;margin:0 auto}
+.logo{font-family:'Raleway',sans-serif;font-weight:900;font-size:1.4rem;color:#fff;display:flex;align-items:center;gap:10px}
+.logo i{color:var(--yellow);background:rgba(255,214,10,.15);padding:8px 10px;border-radius:8px}
+.logo span{color:var(--yellow)}
+.nav-links{display:flex;gap:32px;align-items:center}
+.nav-links a{color:#fff;font-weight:500;font-size:.95rem;transition:color .2s}
+.nav-links a:hover{color:var(--yellow)}
+.nav-cta{background:var(--yellow);color:var(--charcoal)!important;padding:10px 18px;border-radius:6px;font-weight:700}
+.nav-cta:hover{background:#fff;color:var(--charcoal)!important}
+.hamburger{display:none;background:none;border:none;color:#fff;font-size:1.6rem;cursor:pointer;padding:8px}
+
+/* HERO */
+.hero{position:relative;background:linear-gradient(135deg,#1C1C1E 0%,#2C2C2E 60%,#1C1C1E 100%);color:#fff;overflow:hidden;padding:90px 0 110px}
+.hero::before{content:"";position:absolute;inset:0;background-image:
+  linear-gradient(rgba(255,214,10,.06) 1px,transparent 1px),
+  linear-gradient(90deg,rgba(255,214,10,.06) 1px,transparent 1px);
+  background-size:60px 60px;mask-image:radial-gradient(ellipse at top right,#000 30%,transparent 70%)}
+.hero::after{content:"";position:absolute;width:520px;height:520px;background:radial-gradient(circle,var(--yellow) 0%,transparent 65%);right:-150px;top:-150px;opacity:.18;border-radius:50%}
+.hero-grid{display:grid;grid-template-columns:1.3fr 1fr;gap:50px;align-items:center;position:relative;z-index:2}
+.hero-tag{display:inline-flex;align-items:center;gap:8px;background:rgba(255,214,10,.12);border:1px solid rgba(255,214,10,.35);color:var(--yellow);padding:8px 16px;border-radius:30px;font-size:.85rem;font-weight:600;margin-bottom:24px}
+.hero h1{font-size:clamp(2.1rem,5vw,3.6rem);color:#fff;margin-bottom:22px;letter-spacing:-.5px}
+.hero h1 em{color:var(--yellow);font-style:normal;position:relative}
+.hero p.sub{font-size:1.1rem;color:#d1d1d6;margin-bottom:32px;max-width:580px}
+.hero-ctas{display:flex;gap:14px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:16px 28px;border-radius:8px;font-weight:700;font-family:'Raleway',sans-serif;cursor:pointer;border:none;font-size:1rem;transition:all .25s ease;min-height:52px}
+.btn-primary{background:var(--yellow);color:var(--charcoal)}
+.btn-primary:hover{transform:translateY(-3px);box-shadow:0 12px 30px rgba(255,214,10,.4)}
+.btn-outline{background:transparent;color:#fff;border:2px solid rgba(255,255,255,.4)}
+.btn-outline:hover{border-color:var(--yellow);color:var(--yellow)}
+
+/* Hero visual */
+.hero-visual{position:relative;height:380px}
+.hero-card{position:absolute;background:rgba(255,255,255,.06);backdrop-filter:blur(10px);border:1px solid rgba(255,214,10,.25);border-radius:16px;padding:20px;color:#fff}
+.hc1{top:20px;left:0;width:230px}
+.hc2{top:130px;right:0;width:240px}
+.hc3{bottom:0;left:60px;width:240px}
+.hero-card i{color:var(--yellow);font-size:1.6rem;margin-bottom:10px}
+.hero-card h4{color:#fff;font-size:1rem;margin-bottom:6px}
+.hero-card p{font-size:.85rem;color:#c7c7cc;margin:0}
+.hero-bolt{position:absolute;font-size:14rem;color:rgba(255,214,10,.05);top:50%;left:50%;transform:translate(-50%,-50%);z-index:0}
+
+/* Trust bar */
+.trust{background:var(--yellow);padding:18px 0;color:var(--charcoal)}
+.trust-wrap{display:flex;justify-content:space-around;flex-wrap:wrap;gap:20px;text-align:center}
+.trust-item{display:flex;align-items:center;gap:10px;font-weight:600;font-size:.95rem}
+.trust-item i{font-size:1.2rem}
+
+/* Section base */
+section{padding:90px 0}
+.eyebrow{text-transform:uppercase;letter-spacing:3px;font-size:.8rem;font-weight:700;color:var(--charcoal);background:var(--yellow);display:inline-block;padding:6px 14px;border-radius:4px;margin-bottom:18px}
+.section-title{font-size:clamp(1.9rem,4vw,2.8rem);margin-bottom:18px}
+.section-intro{color:var(--grey);max-width:680px;font-size:1.05rem}
+
+/* About */
+.about{background:var(--white)}
+.about-grid{display:grid;grid-template-columns:1.1fr 1fr;gap:60px;align-items:center}
+.about-text p{margin-top:18px;color:#444}
+.stats{display:grid;grid-template-columns:1fr;gap:18px}
+.stat-card{background:linear-gradient(135deg,var(--charcoal) 0%,#2C2C2E 100%);color:#fff;padding:30px 32px;border-radius:18px;display:flex;align-items:center;gap:24px;position:relative;overflow:hidden;border-left:5px solid var(--yellow)}
+.stat-card::after{content:"";position:absolute;right:-30px;bottom:-30px;width:120px;height:120px;background:radial-gradient(circle,var(--yellow) 0%,transparent 70%);opacity:.15;border-radius:50%}
+.stat-num{font-family:'Raleway',sans-serif;font-weight:900;font-size:2.6rem;color:var(--yellow);line-height:1}
+.stat-label{font-size:.95rem;color:#d1d1d6;font-weight:500}
+
+/* Services */
+.services{background:var(--yellow-tint);position:relative}
+.services-head{text-align:center;margin-bottom:60px}
+.services-head .section-intro{margin:18px auto 0}
+.svc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:26px}
+.svc-card{background:#fff;border-radius:14px;padding:36px 30px;transition:all .3s ease;border:1px solid #eee;position:relative;overflow:hidden}
+.svc-card::before{content:"";position:absolute;top:0;left:0;width:100%;height:4px;background:var(--yellow);transform:scaleX(0);transform-origin:left;transition:transform .3s}
+.svc-card:hover{transform:translateY(-8px);box-shadow:0 20px 50px rgba(28,28,30,.12)}
+.svc-card:hover::before{transform:scaleX(1)}
+.svc-icon{width:60px;height:60px;background:var(--yellow);border-radius:12px;display:flex;align-items:center;justify-content:center;font-size:1.5rem;color:var(--charcoal);margin-bottom:20px}
+.svc-card h3{font-size:1.25rem;margin-bottom:12px}
+.svc-card p{color:var(--grey);font-size:.95rem}
+
+/* Why */
+.why{background:#fff}
+.why-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:30px;margin-top:50px}
+.why-item{display:flex;gap:22px;padding:28px;background:var(--light);border-radius:14px;border-left:4px solid var(--yellow);transition:transform .25s}
+.why-item:hover{transform:translateX(6px)}
+.why-icon{flex-shrink:0;width:54px;height:54px;background:var(--charcoal);color:var(--yellow);border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:1.2rem}
+.why-item h3{font-size:1.15rem;margin-bottom:8px}
+.why-item p{color:var(--grey);font-size:.93rem}
+
+/* Process */
+.process{background:var(--charcoal);color:#fff;position:relative;overflow:hidden}
+.process::before{content:"";position:absolute;inset:0;background-image:
+  radial-gradient(circle at 20% 30%,rgba(255,214,10,.08) 0%,transparent 40%),
+  radial-gradient(circle at 80% 70%,rgba(255,214,10,.06) 0%,transparent 40%)}
+.process .section-title{color:#fff}
+.process-head{text-align:center;margin-bottom:60px;position:relative}
+.process-head .section-intro{color:#a1a1a6;margin:18px auto 0}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;position:relative;z-index:2}
+.step{background:rgba(255,255,255,.04);border:1px solid rgba(255,214,10,.2);padding:32px 24px;border-radius:14px;position:relative;text-align:center}
+.step-num{display:inline-flex;align-items:center;justify-content:center;width:54px;height:54px;background:var(--yellow);color:var(--charcoal);border-radius:50%;font-family:'Raleway',sans-serif;font-weight:900;font-size:1.4rem;margin-bottom:18px}
+.step h3{color:#fff;font-size:1.15rem;margin-bottom:10px}
+.step p{color:#c7c7cc;font-size:.92rem}
+
+/* Testimonials */
+.testimonials{background:var(--yellow-tint);position:relative}
+.testimonials::before{content:"";position:absolute;inset:0;background-image:radial-gradient(circle,rgba(28,28,30,.05) 1px,transparent 1px);background-size:25px 25px;opacity:.5}
+.testimonials-head{text-align:center;margin-bottom:55px;position:relative}
+.t-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:26px;position:relative}
+.t-card{background:#fff;padding:34px 28px;border-radius:14px;box-shadow:0 8px 24px rgba(28,28,30,.06);position:relative}
+.t-card::before{content:"\201C";position:absolute;top:-10px;left:20px;font-family:'Raleway',serif;font-size:5rem;color:var(--yellow);line-height:1;font-weight:900}
+.t-stars{color:var(--yellow);margin-bottom:14px;font-size:1rem}
+.t-quote{color:#333;font-size:.95rem;margin-bottom:22px;font-style:italic}
+.t-author{display:flex;align-items:center;gap:12px;border-top:1px solid #eee;padding-top:16px}
+.t-avatar{width:42px;height:42px;border-radius:50%;background:var(--charcoal);color:var(--yellow);display:flex;align-items:center;justify-content:center;font-weight:700;font-family:'Raleway',sans-serif}
+.t-name{font-weight:700;font-size:.95rem}
+
+/* FAQ */
+.faq{background:#fff}
+.faq-wrap{max-width:820px;margin:50px auto 0}
+.faq-item{background:var(--light);border-radius:12px;margin-bottom:14px;overflow:hidden;border:1px solid #eee}
+.faq-q{width:100%;background:none;border:none;padding:22px 26px;text-align:left;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:20px;font-family:'Raleway',sans-serif;font-weight:700;font-size:1.05rem;color:var(--charcoal)}
+.faq-q i{color:var(--yellow);background:var(--charcoal);width:34px;height:34px;border-radius:50%;display:flex;align-items:center;justify-content:center;flex-shrink:0;transition:transform .3s;font-size:.85rem}
+.faq-item.active .faq-q i{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .35s ease;color:#444}
+.faq-item.active .faq-a{max-height:400px}
+.faq-a-inner{padding:0 26px 22px;font-size:.97rem}
+
+/* Hours & Map */
+.locate{background:var(--yellow-tint)}
+.locate-grid{display:grid;grid-template-columns:1fr 1.3fr;gap:40px;align-items:stretch}
+.hours-box{background:var(--charcoal);color:#fff;padding:40px;border-radius:16px;border-top:6px solid var(--yellow)}
+.hours-box h3{color:#fff;font-size:1.4rem;margin-bottom:24px;display:flex;align-items:center;gap:12px}
+.hours-box h3 i{color:var(--yellow)}
+.hour-row{display:flex;justify-content:space-between;padding:12px 0;border-bottom:1px solid rgba(255,255,255,.1);font-size:.95rem}
+.hour-row:last-child{border:none}
+.hour-row span:first-child{color:#d1d1d6}
+.hour-row span:last-child{font-weight:600;color:var(--yellow)}
+.hour-row.closed span:last-child{color:#8e8e93}
+.address-block{margin-top:24px;padding-top:24px;border-top:1px solid rgba(255,255,255,.1)}
+.address-block p{color:#d1d1d6;font-size:.95rem;display:flex;gap:10px;align-items:flex-start}
+.address-block i{color:var(--yellow);margin-top:4px}
+.map-box{position:relative;border-radius:16px;overflow:hidden;min-height:420px;box-shadow:0 12px 30px rgba(0,0,0,.12)}
+.map-box iframe{width:100%;height:100%;border:0;position:absolute;inset:0}
+
+/* Contact */
+.contact{background:var(--charcoal);color:#fff;text-align:center;position:relative;overflow:hidden}
+.contact::before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 50% 50%,rgba(255,214,10,.1) 0%,transparent 60%)}
+.contact-inner{position:relative;z-index:2;max-width:780px;margin:0 auto}
+.contact h2{color:#fff;font-size:clamp(1.9rem,4vw,2.6rem);margin-bottom:18px}
+.contact p{color:#c7c7cc;margin-bottom:34px;font-size:1.05rem}
+.call-btn{display:inline-flex;align-items:center;gap:14px;background:var(--yellow);color:var(--charcoal);padding:22px 42px;border-radius:60px;font-family:'Raleway',sans-serif;font-weight:800;font-size:1.3rem;transition:all .3s;box-shadow:0 10px 30px rgba(255,214,10,.3)}
+.call-btn:hover{transform:translateY(-4px);box-shadow:0 16px 40px rgba(255,214,10,.5)}
+.call-btn i{font-size:1.4rem}
+.contact-form{margin-top:50px;background:rgba(255,255,255,.04);border:1px solid rgba(255,214,10,.2);padding:36px;border-radius:16px;text-align:left}
+.contact-form h3{color:#fff;margin-bottom:20px;text-align:center}
+.form-row{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-bottom:14px}
+.contact-form input,.contact-form textarea{width:100%;padding:14px 16px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.15);border-radius:8px;color:#fff;font-family:inherit;font-size:.95rem}
+.contact-form input::placeholder,.contact-form textarea::placeholder{color:#8e8e93}
+.contact-form input:focus,.contact-form textarea:focus{outline:none;border-color:var(--yellow)}
+.contact-form textarea{min-height:120px;resize:vertical;margin-bottom:14px}
+.contact-form button{width:100%}
+
+/* Footer */
+footer{background:#0E0E10;color:#a1a1a6;padding:60px 0 30px}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:40px;margin-bottom:40px}
+.foot-col h4{color:#fff;font-size:1.05rem;margin-bottom:18px}
+.foot-col p,.foot-col a{font-size:.92rem;color:#a1a1a6;display:block;margin-bottom:10px;transition:color .2s}
+.foot-col a:hover{color:var(--yellow)}
+.foot-logo{font-family:'Raleway',sans-serif;font-weight:900;color:#fff;font-size:1.3rem;margin-bottom:14px;display:flex;align-items:center;gap:10px}
+.foot-logo i{color:var(--yellow)}
+.foot-bottom{border-top:1px solid #1f1f22;padding-top:24px;text-align:center;font-size:.85rem}
+
+/* Responsive */
+@media(max-width:992px){
+  .hero-grid{grid-template-columns:1fr}
+  .hero-visual{height:300px;margin-top:20px}
+  .about-grid{grid-template-columns:1fr;gap:40px}
+  .svc-grid{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .t-grid{grid-template-columns:1fr;max-width:560px;margin:0 auto}
+  .locate-grid{grid-template-columns:1fr}
+  .map-box{min-height:340px}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media(max-width:768px){
+  section{padding:70px 0}
+  .nav-links{position:absolute;top:100%;left:0;right:0;background:var(--charcoal);flex-direction:column;padding:0;gap:0;max-height:0;overflow:hidden;transition:max-height .35s ease;border-top:1px solid #2c2c2e}
+  .nav-links.open{max-height:500px;padding:14px 0}
+  .nav-links a{padding:14px 24px;width:100%;border-bottom:1px solid #2c2c2e}
+  .nav-cta{margin:10px 24px;text-align:center}
+  .hamburger{display:block}
+  .hero{padding:60px 0 80px}
+  .hero-visual{display:none}
+  .why-grid{grid-template-columns:1fr}
+  .form-row{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr;text-align:center}
+  .foot-logo{justify-content:center}
+}
+@media(max-width:480px){
+  .container{padding:0 18px}
+  .svc-grid{grid-template-columns:1fr}
+  .steps{grid-template-columns:1fr}
+  .hero-ctas{flex-direction:column;align-items:stretch}
+  .btn{justify-content:center}
+  .call-btn{font-size:1.05rem;padding:18px 28px;width:100%;justify-content:center}
+  .stat-card{padding:24px}
+  .stat-num{font-size:2.1rem}
+  .contact-form{padding:24px}
+  .hours-box{padding:28px}
+}
+</style>
+</head>
+<body>
+
+<nav class="navbar">
+  <div class="nav-wrap">
+    <a href="#" class="logo"><i class="fa-solid fa-bolt"></i> Effective<span>.</span></a>
+    <button class="hamburger" id="hamburger" aria-label="Menu"><i class="fa-solid fa-bars"></i></button>
+    <div class="nav-links" id="navLinks">
+      <a href="#about">About</a>
+      <a href="#services">Services</a>
+      <a href="#process">Process</a>
+      <a href="#faq">FAQ</a>
+      <a href="#contact">Contact</a>
+      <a href="tel:0353398087" class="nav-cta">(03) 5339 8087</a>
+    </div>
+  </div>
+</nav>
+
+<header class="hero">
+  <i class="fa-solid fa-bolt hero-bolt"></i>
+  <div class="container hero-grid">
+    <div class="hero-text">
+      <span class="hero-tag"><i class="fa-solid fa-location-dot"></i> Based in Wendouree · Servicing Greater Ballarat</span>
+      <h1>Honest Electrical Work Across Ballarat — From Quick Call-Outs to <em>Off-Grid Solar</em></h1>
+      <p class="sub">Based in Wendouree and trusted across the Ballarat region, Nick and the team at Effective Electrical handle everything from emergency power issues to full off-grid installations. Straight answers, fair quotes, and quality work that lasts.</p>
+      <div class="hero-ctas">
+        <a href="tel:0353398087" class="btn btn-primary"><i class="fa-solid fa-phone"></i> Book a Sparkie</a>
+        <a href="#contact" class="btn btn-outline">Get a Free Quote <i class="fa-solid fa-arrow-right"></i></a>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="hero-card hc1"><i class="fa-solid fa-bolt"></i><h4>Emergency Call-Outs</h4><p>On-site within 30 minutes</p></div>
+      <div class="hero-card hc2"><i class="fa-solid fa-solar-panel"></i><h4>Off-Grid Solar</h4><p>Full system design &amp; install</p></div>
+      <div class="hero-card hc3"><i class="fa-solid fa-shield-halved"></i><h4>Licensed &amp; Compliant</h4><p>Australian Standards, every job</p></div>
+    </div>
+  </div>
+</header>
+
+<div class="trust">
+  <div class="container trust-wrap">
+    <div class="trust-item"><i class="fa-solid fa-clock"></i> 30-Minute Emergency Response</div>
+    <div class="trust-item"><i class="fa-solid fa-star"></i> 5-Star Reviewed Locally</div>
+    <div class="trust-item"><i class="fa-solid fa-certificate"></i> Fully Licensed Victorian Electricians</div>
+  </div>
+</div>
+
+<section class="about" id="about">
+  <div class="container about-grid">
+    <div class="about-text">
+      <span class="eyebrow">About Us</span>
+      <h2 class="section-title">The Sparkies Behind Effective Electrical</h2>
+      <p>Effective Electrical is a locally owned and operated team led by Nick, working out of Wendouree and looking after homes, farms, and businesses right across the Ballarat region. We've built our name on doing what we say we'll do — turning up on time, giving honest advice, and finishing the job properly.</p>
+      <p>Whether it's a 30-minute response to a power outage or a sizeable off-grid solar installation through our Ballarat Solar arm, our customers tell us the same thing: clear communication, first-class workmanship, and a fair price. No surprises, no shortcuts.</p>
+    </div>
+    <div class="stats">
+      <div class="stat-card"><div class="stat-num">30min</div><div class="stat-label">Emergency Response Time</div></div>
+      <div class="stat-card"><div class="stat-num">100%</div><div class="stat-label">5-Star Reviews</div></div>
+      <div class="stat-card"><div class="stat-num">1000+</div><div class="stat-label">Local Jobs Completed</div></div>
+    </div>
+  </div>
+</section>
+
+<section class="services" id="services">
+  <div class="container">
+    <div class="services-head">
+      <span class="eyebrow">What We Do</span>
+      <h2 class="section-title">Electrical Services Across Ballarat</h2>
+      <p class="section-intro">From emergency call-outs at midnight to fully engineered off-grid solar systems, we handle the lot — and we do it properly.</p>
+    </div>
+    <div class="svc-grid">
+      <div class="svc-card"><div class="svc-icon"><i class="fa-solid fa-bolt"></i></div><h3>Emergency Electrical Call-Outs</h3><p>When the power goes down, we move fast — our team has been known to be on-site within 30 minutes of the call. We diagnose the fault, get your power back on, and explain exactly what went wrong.</p></div>
+      <div class="svc-card"><div class="svc-icon"><i class="fa-solid fa-lightbulb"></i></div><h3>Off-Grid Solar Installations</h3><p>Through our Ballarat Solar division, we design and install complete off-grid systems for rural properties around the Central Highlands. Every system is sized properly for your usage, with competitive quotes and no overselling.</p></div>
+      <div class="svc-card"><div class="svc-icon"><i class="fa-solid fa-plug"></i></div><h3>Diesel &amp; Backup Generators</h3><p>From supply and installation through to ongoing servicing, we set up reliable backup power for homes, farms, and businesses. We make sure your generator kicks in when you need it most.</p></div>
+      <div class="svc-card"><div class="svc-icon"><i class="fa-solid fa-house"></i></div><h3>Residential &amp; Commercial Wiring</h3><p>Renovations, new builds, switchboard upgrades and full rewires — all completed to Australian Standards by licensed electricians. We work cleanly, communicate clearly, and leave the site tidy.</p></div>
+      <div class="svc-card"><div class="svc-icon"><i class="fa-solid fa-shield-halved"></i></div><h3>Safety Inspections &amp; Testing</h3><p>Property safety checks, RCD installation, and electrical compliance for landlords, real estate agents, and business owners. Detailed reporting so you know exactly what's safe and what needs attention.</p></div>
+      <div class="svc-card"><div class="svc-icon"><i class="fa-solid fa-phone-volume"></i></div><h3>Free Quotes &amp; Honest Advice</h3><p>Not sure what you need? Give us a ring. We'll talk it through, come for a look if it helps, and give you a clear written quote with no pressure and no hidden extras.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="why">
+  <div class="container">
+    <div style="text-align:center">
+      <span class="eyebrow">Why Choose Us</span>
+      <h2 class="section-title">Local Sparkies You Can Actually Rely On</h2>
+    </div>
+    <div class="why-grid">
+      <div class="why-item"><div class="why-icon"><i class="fa-solid fa-truck-fast"></i></div><div><h3>On-Site in 30 Minutes</h3><p>When something goes wrong with your power, waiting around isn't an option. Our Ballarat-based team prioritises emergency call-outs and gets to you fast.</p></div></div>
+      <div class="why-item"><div class="why-icon"><i class="fa-solid fa-solar-panel"></i></div><div><h3>Off-Grid Specialists</h3><p>Big off-grid solar projects don't faze us — we've designed and installed systems for rural blocks all over the region. Competitive quotes and proper engineering, every time.</p></div></div>
+      <div class="why-item"><div class="why-icon"><i class="fa-solid fa-handshake"></i></div><div><h3>Straight-Up Honest Advice</h3><p>We'll tell you what actually needs doing, not what pads the invoice. Customers regularly tell us our honesty is what made them call back.</p></div></div>
+      <div class="why-item"><div class="why-icon"><i class="fa-solid fa-award"></i></div><div><h3>Quality That Lasts</h3><p>Every job is finished to a standard we're happy to put our name on. Tidy work, the right materials, and full compliance with Australian Standards.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="process" id="process">
+  <div class="container">
+    <div class="process-head">
+      <span class="eyebrow">How It Works</span>
+      <h2 class="section-title">A Simple, No-Nonsense Process</h2>
+      <p class="section-intro">From the first phone call to the final tidy-up, here's exactly how we work with you.</p>
+    </div>
+    <div class="steps">
+      <div class="step"><div class="step-num">1</div><h3>Get in Touch</h3><p>Give us a call or send through your job details and we'll get back to you quickly with the next step.</p></div>
+      <div class="step"><div class="step-num">2</div><h3>On-Site Assessment</h3><p>We come out, take a proper look at the job, and talk through your options in plain English.</p></div>
+      <div class="step"><div class="step-num">3</div><h3>Clear, Competitive Quote</h3><p>You'll get a transparent written quote with no hidden extras — what we say is what you pay.</p></div>
+      <div class="step"><div class="step-num">4</div><h3>Job Done Properly</h3><p>We complete the work to Australian Standards, clean up after ourselves, and stand behind every install.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="testimonials">
+  <div class="container">
+    <div class="testimonials-head">
+      <span class="eyebrow">Reviews</span>
+      <h2 class="section-title">What Our Ballarat Customers Say</h2>
+    </div>
+    <div class="t-grid">
+      <div class="t-card">
+        <div class="t-stars">★★★★★</div>
+        <p class="t-quote">We got a diesel generator installed by these guys 2 years ago and since day 1 they have been professional and honest. Today we had an issue with power outage and they were onsite in 30mins to rectify.</p>
+        <div class="t-author"><div class="t-avatar">FC</div><div><div class="t-name">Fiona Carbury</div></div></div>
+      </div>
+      <div class="t-card">
+        <div class="t-stars">★★★★★</div>
+        <p class="t-quote">We're so happy with our big, new off-grid installation from Nick and his team at Effective/Ballarat Solar. The project was a sizeable undertaking; Effective gave us a very competitive quote.</p>
+        <div class="t-author"><div class="t-avatar">DG</div><div><div class="t-name">David G</div></div></div>
+      </div>
+      <div class="t-card">
+        <div class="t-stars">★★★★★</div>
+        <p class="t-quote">Nick and the team at Effective Electrical were fantastic. The quality of work, communication and honest advice was first class. I highly recommend Effective Electrical!!</p>
+        <div class="t-author"><div class="t-avatar">DH</div><div><div class="t-name">Dan Hale</div></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="faq" id="faq">
+  <div class="container">
+    <div style="text-align:center">
+      <span class="eyebrow">FAQ</span>
+      <h2 class="section-title">Common Questions, Answered</h2>
+    </div>
+    <div class="faq-wrap">
+      <div class="faq-item"><button class="faq-q">Do you cover areas outside Ballarat? <i class="fa-solid fa-plus"></i></button><div class="faq-a"><div class="faq-a-inner">Yes — while we're based in Wendouree, we regularly work across the broader Ballarat region including Buninyong, Creswick, Daylesford, and surrounding rural properties. Give us a call with your address and we'll let you know straight away.</div></div></div>
+      <div class="faq-item"><button class="faq-q">How quickly can you respond to an emergency power issue? <i class="fa-solid fa-plus"></i></button><div class="faq-a"><div class="faq-a-inner">Our team aims to be on-site within 30 minutes for urgent call-outs in the Ballarat area, and we've got a strong track record of hitting that. If you're without power or have a safety concern, ring us first — we'll prioritise you.</div></div></div>
+      <div class="faq-item"><button class="faq-q">Can you handle full off-grid solar projects? <i class="fa-solid fa-plus"></i></button><div class="faq-a"><div class="faq-a-inner">Absolutely — off-grid is one of our specialties through Ballarat Solar. We've designed and installed sizeable systems for rural homes and properties, and we'll work through the project with you from initial sizing right through to commissioning.</div></div></div>
+      <div class="faq-item"><button class="faq-q">Are your electricians fully licensed? <i class="fa-solid fa-plus"></i></button><div class="faq-a"><div class="faq-a-inner">Yes, every electrician on our team is fully licensed in Victoria and our work is completed to Australian Standards. We're happy to provide compliance certificates and documentation for any job we complete.</div></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="locate">
+  <div class="container">
+    <div style="text-align:center;margin-bottom:50px">
+      <span class="eyebrow">Visit / Hours</span>
+      <h2 class="section-title">Find Us in Wendouree</h2>
+    </div>
+    <div class="locate-grid">
+      <div class="hours-box">
+        <h3><i class="fa-solid fa-clock"></i> Trading Hours</h3>
+        <div class="hour-row"><span>Monday</span><span>7:30am – 4:30pm</span></div>
+        <div class="hour-row"><span>Tuesday</span><span>7:30am – 4:30pm</span></div>
+        <div class="hour-row"><span>Wednesday</span><span>7:30am – 4:30pm</span></div>
+        <div class="hour-row"><span>Thursday</span><span>7:30am – 4:30pm</span></div>
+        <div class="hour-row"><span>Friday</span><span>7:30am – 4:30pm</span></div>
+        <div class="hour-row closed"><span>Saturday</span><span>Closed</span></div>
+        <div class="hour-row closed"><span>Sunday</span><span>Closed</span></div>
+        <div class="address-block">
+          <p><i class="fa-solid fa-location-dot"></i> 21B Villiers Dr, Wendouree VIC 3355</p>
+          <p><i class="fa-solid fa-phone"></i> <a href="tel:0353398087" style="color:#fff">(03) 5339 8087</a></p>
+        </div>
+      </div>
+      <div class="map-box">
+        <iframe src="https://www.google.com/maps?q=21B+Villiers+Dr,+Wendouree+VIC+3355&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Effective Electrical Location"></iframe>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="container contact-inner">
+    <span class="eyebrow">Get In Touch</span>
+    <h2>Need a Sparkie? Let's Sort It.</h2>
+    <p>Whether it's an after-hours emergency or you're planning a full off-grid solar build, give us a ring or drop us a line. We'll come back to you fast with straight answers.</p>
+    <a href="tel:0353398087" class="call-btn"><i class="fa-solid fa-phone"></i> Call (03) 5339 8087</a>
+    
+    <form class="contact-form" action="mailto:info@effectiveelectrical.com.au" method="post" enctype="text/plain">
+      <h3>Or Send Us a Quick Message</h3>
+      <div class="form-row">
+        <input type="text" name="name" placeholder="Your name" required>
+        <input type="tel" name="phone" placeholder="Phone number" required>
+      </div>
+      <div class="form-row">
+        <input type="email" name="email" placeholder="Email address" required>
+        <input type="text" name="suburb" placeholder="Your suburb">
+      </div>
+      <textarea name="message" placeholder="Tell us about the job..." required></textarea>
+      <button type="submit" class="btn btn-primary"><i class="fa-solid fa-paper-plane"></i> Send Enquiry</button>
+    </form>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <div class="foot-grid">
+      <div class="foot-col">
+        <div class="foot-logo"><i class="fa-solid fa-bolt"></i> Effective Electrical Pty Ltd</div>
+        <p>Locally owned electrical contractors based in Wendouree, looking after homes, farms and businesses across the Ballarat region. Emergency call-outs, off-grid solar, generators and everything in between.</p>
+      </div>
+      <div class="foot-col">
+        <h4>Quick Links</h4>
+        <a href="#about">About Us</a>
+        <a href="#services">Services</a>
+        <a href="#process">How We Work</a>
+        <a href="#faq">FAQ</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <div class="foot-col">
+        <h4>Contact</h4>
+        <a href="tel:0353398087"><i class="fa-solid fa-phone" style="color:var(--yellow);width:18px"></i> (03) 5339 8087</a>
+        <p><i class="fa-solid fa-location-dot" style="color:var(--yellow);width:18px"></i> 21B Villiers Dr, Wendouree VIC 3355</p>
+        <p><i class="fa-solid fa-clock" style="color:var(--yellow);width:18px"></i> Mon–Fri: 7:30am – 4:30pm</p>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      &copy; 2026 Effective Electrical Pty Ltd. All rights reserved. · Licensed Victorian Electricians
+    </div>
+  </div>
+</footer>
+
+<script>
+// Mobile nav
+const burger = document.getElementById('hamburger');
+const links = document.getElementById('navLinks');
+burger.addEventListener('click', () => {
+  links.classList.toggle('open');
+  const icon = burger.querySelector('i');
+  icon.classList.toggle('fa-bars');
+  icon.classList.toggle('fa-xmark');
+});
+document.querySelectorAll('#navLinks a').forEach(a => a.addEventListener('click', () => {
+  links.classList.remove('open');
+  burger.querySelector('i').classList.add('fa-bars');
+  burger.querySelector('i').classList.remove('fa-xmark');
+}));
+
+// FAQ accordion
+document.querySelectorAll('.faq-q').forEach(btn => {
+  btn.addEventListener('click', () => {
+    const item = btn.parentElement;
+    item.classList.toggle('active');
+  });
+});
+</script>
+
+</body>
+</html>
